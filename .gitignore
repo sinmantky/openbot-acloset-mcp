@@ -1,0 +1,8 @@
+acloset_tokens.json
+acloset_pkce.json
+opencode.json
+*token*.json
+*secret*
+.env
+.DS_Store
+Thumbs.db
