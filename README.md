@@ -21,3 +21,12 @@ Windows版 **OpenBot**（および連携するiOS版）から **OpenCode** 経�
 1. `setup-acloset.ps1` を PowerShell で実行し、開いたブラウザで Acloset にログインして「許可」を押します。
 2. リダイレクト先の URL（`https://example.com...`）をコピーして PowerShell に貼り付けると、自動でトークン取得と `opencode.json` の設定が完了します。
 3. LM Studio などのローカルLLMで画像URLエラーが出る場合は、`opencode.json` の該当モデル設定で入力モダリティを `["text"]` のみに指定してください。
+
+## Quick Start (macOS / Linux)
+1. Clone this repository and run the shell script (requires curl and python3):
+   ```bash
+   chmod +x ./setup-acloset.sh
+   ./setup-acloset.sh
+   ```
+2. Sign in to Acloset in the browser that opens and click **Allow**.
+3. Copy the redirected URL (https://example.com...) and paste it into your terminal.
