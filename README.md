@@ -2,6 +2,13 @@
 
 Setup guide and PKCE authentication script to connect the **Acloset** remote MCP server to **OpenBot** (via **OpenCode**) on Windows.
 
+## What are OpenBot & Acloset?
+
+- **[OpenBot](https://https://github.com):** A local-first multi-agent runtime and desktop/mobile assistant that wraps local AI coding CLIs (such as OpenCode, Claude Code, and Codex) with persistent browser automation, scheduling, and remote iOS control.
+- **[Acloset](https://acloset.net):** A digital wardrobe management app and AI outfit styling platform that lets users catalog their clothes, track outfit history, and connect their closet to AI assistants via its remote MCP server.
+
+---
+
 ## Why This Workaround Is Needed
 1. **OAuth Redirect Restriction:** OpenCode's built-in OAuth flow uses `http://127.0.0.1`, which Acloset's production server rejects (`invalid_redirect_uri`). This script uses Dynamic Client Registration (`/oauth/register`) with PKCE to acquire a Bearer token cleanly.
 2. **Local LLM Image URL Compatibility:** Acloset's `show_clothes` returns external `https://` image URLs, causing local servers (like LM Studio) to throw `'url' field must be a base64 encoded image`. Setting the model's input modality to `["text"]` in `opencode.json` resolves this.
