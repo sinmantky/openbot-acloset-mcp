@@ -4,8 +4,8 @@ Setup guide and PKCE authentication script to connect the **Acloset** remote MCP
 
 ## What are OpenBot & Acloset?
 
-- **[OpenBot](https://https://github.com):** A local-first multi-agent runtime and desktop/mobile assistant that wraps local AI coding CLIs (such as OpenCode, Claude Code, and Codex) with persistent browser automation, scheduling, and remote iOS control.
-- **[Acloset](https://acloset.net):** A digital wardrobe management app and AI outfit styling platform that lets users catalog their clothes, track outfit history, and connect their closet to AI assistants via its remote MCP server.
+- **[OpenBot](https://github.com/nightly-labs/openbot):** A local-first multi-agent runtime and desktop/mobile assistant that wraps local AI coding CLIs (such as OpenCode, Claude Code, and Codex) with persistent browser automation, scheduling, and remote iOS control.
+- **[Acloset](https://www.acloset.app):** A digital wardrobe management app and AI outfit styling platform that lets users catalog their clothes, track outfit history, and connect their closet to AI assistants via its remote MCP server.
 
 ---
 
